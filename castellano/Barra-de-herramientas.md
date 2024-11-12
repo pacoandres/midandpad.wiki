@@ -14,4 +14,4 @@ La barra de herramientas dispone de los siguientes botones:
 
 * <img src="img/edit.svg" height="30px"> Cambia al modo edición para cambiar el comportamiento de los pads y deslizadores. En este modo no se envían mensajes MIDI.
 
-* <img src="../img/play.svg" height="30px"> Cambia al modo Play. Es el modo por defecto.
+* <img src="img/play.svg" height="30px"> Cambia al modo Play. Es el modo por defecto.
