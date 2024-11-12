@@ -1,0 +1,3 @@
+In this screen we can configure the app input and output MIDI device, and also the default MIDI channel.
+
+**IMPORTANT**: in some pad working modes (roll or arpeggio) the app needs to receive the *CLOCK* message from a sequencer for sync notes with the other voices. By default, the PPQ is configured in 24 (MIDI standard) but you must check it with your sequencer as some of them allows to change it, and it must to be the same in order to hear all in sync.

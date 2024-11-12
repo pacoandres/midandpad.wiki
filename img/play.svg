@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg2"
+   viewBox="0 0 128 127.26508"
+   version="1.1"
+   sodipodi:docname="playbuttonclear.svg"
+   width="128"
+   height="127.26508"
+   inkscape:version="1.3.2 (091e20ef0f, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="4.5281399"
+     inkscape:cx="93.636682"
+     inkscape:cy="93.195"
+     inkscape:window-width="1920"
+     inkscape:window-height="1048"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <g
+     id="layer1"
+     transform="matrix(0.68277048,0,0,0.68277048,-93.640904,-124.95654)">
+    <path
+       id="path3765"
+       d="m 302.86,272.36 c 0,45.761 -37.096,82.857 -82.857,82.857 -45.761,0 -82.857,-37.096 -82.857,-82.857 0,-45.761 37.096,-82.857 82.857,-82.857 45.761,0 82.857,37.096 82.857,82.857 z"
+       transform="matrix(1.1248,0,0,1.1248,-16.037,-30.139)"
+       fill="#006261" />
+    <path
+       id="path2985"
+       d="m 302.86,272.36 c 0,45.761 -37.096,82.857 -82.857,82.857 -45.761,0 -82.857,-37.096 -82.857,-82.857 0,-45.761 37.096,-82.857 82.857,-82.857 45.761,0 82.857,37.096 82.857,82.857 z"
+       transform="matrix(1.0345,0,0,1.0345,-4.7291,-6.5347)"
+       fill="#008080" />
+    <path
+       id="path3767"
+       d="M 207.71,334.05 279.087,289.842 207.71,245.634"
+       fill="#006261" />
+    <path
+       id="path3763"
+       fill="#ffffff"
+       d="M 196.33,324.22 273.662,275.223 196.33,226.226" />
+  </g>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+        <dc:publisher>
+          <cc:Agent
+             rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Play button (clear style)</dc:title>
+        <dc:date>2013-11-20T12:23:26</dc:date>
+        <dc:description>Play button icon for web. Clear style.</dc:description>
+        <dc:source>https://openclipart.org/detail/188943/play-button-clear-style-by-diamonjohn-188943</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>diamonjohn</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>button</rdf:li>
+            <rdf:li>clear</rdf:li>
+            <rdf:li>clear style</rdf:li>
+            <rdf:li>go</rdf:li>
+            <rdf:li>mp3</rdf:li>
+            <rdf:li>play</rdf:li>
+            <rdf:li>play button</rdf:li>
+            <rdf:li>player</rdf:li>
+            <rdf:li>push</rdf:li>
+            <rdf:li>run</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

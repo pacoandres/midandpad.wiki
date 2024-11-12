@@ -1,0 +1,3 @@
+Permite configurar el dispositivo de entrada y de salida MIDI, así como el canal por defecto para la aplicación.
+
+Es importante tener en cuenta que para algunos modos de funcionamiento de los pads (roll o arpegio) la aplicación necesita recibir el mensaje *clock* de un secuenciador para sincronizar la duración de la nota con el resto de la composición. Por defecto el parámetro PPQ está en 24 (que es el estándar definido por MIDI en su día), pero hay secuenciadores que permiten cambiarlo y debe coincidir con el de la aplicación para que las cosas no suenen a destiempo.
