@@ -1,4 +1,4 @@
-Read manual in English.
+[Read manual in English](English-manual)
 
 ***
 
