@@ -3,7 +3,7 @@ In the app main window there are three zones:
 * Pads zone (left).
 
 
-* [Toolbar](Toolbar) (a la derecha).
+* [Toolbar](Toolbar) (right).
 
 * Sliders and status zone (between them).
 
