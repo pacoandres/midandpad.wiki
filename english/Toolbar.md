@@ -1,6 +1,6 @@
 The toolbar has the following buttons:
 
-* <img src="/img/Midi_config.svg" height="30px"> Goes to [MIDI configuration](MIDI-configuration.md).
+* <img src="img/Midi_config.svg" height="30px"> Goes to [MIDI configuration](MIDI-configuration.md).
 
 
 * <img src="../img/touchcalibration.svg" height="30px"> Allows touch calibration. This works only on pressure sensitivity devices, others must configure a fixed note velocity.
