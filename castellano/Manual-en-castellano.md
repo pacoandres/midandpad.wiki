@@ -5,6 +5,6 @@ Al entrar en la aplicación se observan tres zonas:
 
 * [Barra de herramientas](Barra-de-herramientas) (a la derecha).
 
-* Zona de deslizadores e indicadores de estado.
+* Zona de deslizadores e indicadores de estado (entre medias).
 
 El uso de las zonas de pads y la de deslizadores es evidente, con lo que no tienen páginas del manual asociadas.
