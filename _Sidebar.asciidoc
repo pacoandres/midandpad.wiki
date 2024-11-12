@@ -4,7 +4,7 @@
 . link:./Manual-en-castellano[Manual en castellano]
 . link:./Barra-de-herramientas[Barra de herramientas]
 . link:./Configuracion-MIDI[Configuración MIDI]
-
+====
 
 .English
 [%collapsible]
@@ -12,3 +12,4 @@
 . link:./English-manual[English manual]
 . link:./Toolbar[Toolbar]
 . link:./Midi-configuration[MIDI configuration]
+====
