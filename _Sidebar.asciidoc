@@ -1,0 +1,5 @@
+.Castellano
+[%collapsible]
+====
+. link:./Manual-en-castellano[Manual en castellano]
+. link:./Configuracion-MIDI[Configuración MIDI]
