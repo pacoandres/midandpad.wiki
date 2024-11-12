@@ -1,6 +1,6 @@
 La barra de herramientas dispone de los siguientes botones:
 
-* <img src="img/Midi_config.svg" height="30px"> Para acceder a la [configuración MIDI](Configuracion-MIDI.md).
+* <img src="img/Midi_config.svg" height="30px"> Para acceder a la [configuración MIDI](Configuracion-MIDI).
 
 
 * <img src="img/touchcalibration.svg" height="30px"> Para acceder a la calibración de la pulsación. Esto solo funciona en los dispositivos que tienen sensibilidad a la presión. En otro caso hay que indicar una velocidad de nota fija (por defecto).
